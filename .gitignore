@@ -1,0 +1,5 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+Smart-Resume-Phase1-Phase2.zip

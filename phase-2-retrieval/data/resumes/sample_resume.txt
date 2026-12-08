@@ -1,0 +1,14 @@
+RESUME
+
+Name: Candidate A
+Education: B.Tech Computer Science
+
+Technical Skills:
+Python, Java, SQL, Machine Learning
+
+Projects:
+1. Student Performance Prediction
+2. Library Management System
+
+Experience:
+2 years

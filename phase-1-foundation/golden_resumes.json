@@ -1,0 +1,63 @@
+
+[
+  {
+    "resume_id": "RES001",
+    "name": "Candidate A",
+    "skills": ["Python", "Java", "SQL", "Machine Learning"],
+    "education": "B.Tech Computer Science",
+    "experience_years": 2,
+    "projects": [
+      "Student Performance Prediction",
+      "Library Management System"
+    ],
+    "expected_category": "Machine Learning"
+  },
+  {
+    "resume_id": "RES002",
+    "name": "Candidate B",
+    "skills": ["HTML", "CSS", "JavaScript", "React"],
+    "education": "B.Tech Information Technology",
+    "experience_years": 1,
+    "projects": [
+      "E-commerce Website",
+      "Portfolio Website"
+    ],
+    "expected_category": "Frontend Development"
+  },
+  {
+    "resume_id": "RES003",
+    "name": "Candidate C",
+    "skills": ["Python", "SQL", "MongoDB", "FastAPI"],
+    "education": "B.Tech Computer Science",
+    "experience_years": 3,
+    "projects": [
+      "Resume Screening API",
+      "Student Database System"
+    ],
+    "expected_category": "Backend Development"
+  },
+  {
+    "resume_id": "RES004",
+    "name": "Candidate D",
+    "skills": ["Java", "Data Structures", "Algorithms", "OOP"],
+    "education": "B.Tech Computer Science",
+    "experience_years": 0,
+    "projects": [
+      "Banking Application",
+      "Online Quiz System"
+    ],
+    "expected_category": "Software Development"
+  },
+  {
+    "resume_id": "RES005",
+    "name": "Candidate E",
+    "skills": ["Python", "TensorFlow", "PyTorch", "Deep Learning"],
+    "education": "B.Tech Artificial Intelligence",
+    "experience_years": 2,
+    "projects": [
+      "Image Classification",
+      "Chatbot Development"
+    ],
+    "expected_category": "Artificial Intelligence"
+  }
+]
