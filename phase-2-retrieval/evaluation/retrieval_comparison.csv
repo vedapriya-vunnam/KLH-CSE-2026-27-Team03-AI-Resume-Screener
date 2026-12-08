@@ -1,0 +1,3 @@
+Method,Hit Rate@1,Hit Rate@2,MRR
+Dense Retrieval,1.0,1.0,1.0
+BM25,1.0,1.0,1.0

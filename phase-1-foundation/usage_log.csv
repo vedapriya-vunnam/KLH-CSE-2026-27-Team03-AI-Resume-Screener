@@ -1,0 +1,2 @@
+Timestamp,Model,Input Tokens,Output Tokens,Total Tokens,Latency,Estimated Cost USD
+2026-12-06T20:07:11,gemini-3.5-flash-lite,14,5,19,1.233,1.67e-05

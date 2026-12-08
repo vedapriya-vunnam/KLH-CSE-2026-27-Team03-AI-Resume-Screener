@@ -1,0 +1,9 @@
+python-dotenv
+google-genai
+tiktoken
+transformers
+torch
+sentencepiece
+scikit-learn
+pandaspython-docx
+sentence-transformers
